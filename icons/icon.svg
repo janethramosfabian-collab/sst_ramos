@@ -1,11 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="96" fill="#1c1b18"/>
-  <g transform="translate(256 262)">
-    <path d="M-150 70 C-150 -50 -90 -120 0 -120 C90 -120 150 -50 150 70 Z" fill="#f2b705"/>
-    <rect x="-34" y="-142" width="68" height="64" rx="14" fill="#f2b705"/>
-    <rect x="-34" y="-142" width="68" height="64" rx="14" fill="none" stroke="#1c1b18" stroke-width="10"/>
-    <rect x="-186" y="62" width="372" height="40" rx="20" fill="#f2b705"/>
-    <path d="M-110 20 C-100 -40 -60 -80 -20 -92" fill="none" stroke="#1c1b18" stroke-opacity=".25" stroke-width="14" stroke-linecap="round"/>
+  <rect width="512" height="512" fill="#f2b705"/>
+  <g transform="translate(256 268) scale(.88)">
+    <!-- cuerpo del casco -->
+    <path d="M-150 70 C-150 -52 -90 -122 0 -122 C90 -122 150 -52 150 70 Z" fill="#1c1b18"/>
+    <!-- lámpara -->
+    <rect x="-40" y="-150" width="80" height="70" rx="16" fill="#1c1b18"/>
+    <circle cx="0" cy="-115" r="22" fill="#fff3c4"/>
+    <circle cx="0" cy="-115" r="11" fill="#f2b705"/>
+    <!-- ala -->
+    <rect x="-190" y="60" width="380" height="46" rx="23" fill="#1c1b18"/>
+    <!-- brillo -->
+    <path d="M-112 22 C-104 -38 -70 -80 -34 -94" fill="none" stroke="#5a5548" stroke-width="14" stroke-linecap="round"/>
   </g>
-  <rect x="64" y="404" width="384" height="14" rx="7" fill="#f2b705" opacity=".9"/>
 </svg>

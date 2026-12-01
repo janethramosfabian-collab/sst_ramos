@@ -1,12 +1,17 @@
 /* Service worker: guarda toda la app en el celular para usarla sin internet. */
-const VERSION = 'jr-seg-minera-v1';
-const ASSETS = [
+const VERSION = 'jr-seg-minera-v4';
+const CORE = [
   './',
   './index.html',
   './styles.css',
   './app.js',
   './data.js',
-  './manifest.webmanifest',
+  './sim-data.js',
+  './sim.js',
+  './gas.js',
+  './manifest.webmanifest'
+];
+const EXTRA = [
   './icons/icon.svg',
   './icons/icon-192.png',
   './icons/icon-512.png',
@@ -16,7 +21,9 @@ const ASSETS = [
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(VERSION).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting())
+    caches.open(VERSION)
+      .then((cache) => cache.addAll(CORE).then(() => Promise.allSettled(EXTRA.map((u) => cache.add(u)))))
+      .then(() => self.skipWaiting())
   );
 });
 
